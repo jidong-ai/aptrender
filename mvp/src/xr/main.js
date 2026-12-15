@@ -117,7 +117,7 @@ $('xrTimer').append(icon('stop', { file: 'xr-stop.svg', size: 40 }), xrTime);
 const NAV = [
   ['person', 'xr-person.svg', '고객정보'],
   ['bag', 'xr-bag.svg', '적용제품'],
-  ['ohouse', 'xr-ohouse.svg', '오늘의집'],
+  ['search', 'xr-search.svg', '제품검색'],
 ];
 for (const [name, file, label] of NAV) {
   const item = el('span', 'item');

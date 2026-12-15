@@ -212,7 +212,7 @@ export const STEPS = [
     chapter: 'island',
     guide: '오늘의집에 등록된 상품을 불러와서 김민선 씨 취향에 어울리는 오브제를 제안해봅시다',
     target: 'nav:ohouse',
-    hint: '오늘의집',
+    hint: '제품검색',
     tablet: { pano: 'kitchen_front', dims: true },
     xr: { screen: 'home', dims: true },
   },

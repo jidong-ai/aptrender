@@ -124,13 +124,13 @@ function draw() {
     g.restore();
   } else if (points.length >= 3) {
     polygon();
-    g.fillStyle = 'rgb(26 160 255 / 0.32)';
+    g.fillStyle = 'rgb(108 151 210 / 0.32)';
     g.fill();
   }
   if (points.length) {
     polygon();
     g.lineWidth = 2 * dpr;
-    g.strokeStyle = '#1aa0ff';
+    g.strokeStyle = '#6c97d2';
     g.stroke();
     points.forEach((p, i) => {
       const [x, y] = toPx(p);
@@ -139,7 +139,7 @@ function draw() {
       g.fillStyle = i === 0 ? '#ffcc33' : '#fff';
       g.fill();
       g.lineWidth = 2 * dpr;
-      g.strokeStyle = '#1aa0ff';
+      g.strokeStyle = '#6c97d2';
       g.stroke();
     });
   }

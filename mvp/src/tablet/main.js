@@ -433,7 +433,7 @@ function render(state) {
 
   // 공간 위 표시
   const want = tabletSceneFor(flow);
-  // 옵션수정 중에는 바닥 적용 영역을 파랗게 표시(Figma '선택 영역', #1AA0FF 20%)
+  // 옵션수정 중에는 바닥 적용 영역을 파랗게 표시(Figma '선택 영역', #6C97D2 20%)
   if (t.area && !want.floor) want.floor = 'area';
   viewer.setPulse(t.area === 'blink' ? 'floor' : null);
   floorSpot.set(step.target === 'floor-surface' ? ANCHORS[want.pano]?.floor : null);

@@ -21,6 +21,7 @@ const PATHS = {
   agent: 'M5 13v-1a7 7 0 0 1 14 0v1M5 13h2.5v5H5zM16.5 13H19v5h-2.5zM19 18c0 1.7-2 3-5 3',
   bag: 'M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2',
   ohouse: 'M4 11l8-7 8 7v9H4zM10 20v-5h4v5',
+  search: 'M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-4.2-4.2',
   stop: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9 9h6v6H9z',
   pencil: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3',
   highlighter: 'M6 14l8-8 4 4-8 8H6zM4 20h8',

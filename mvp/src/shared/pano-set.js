@@ -138,7 +138,7 @@ export async function createPanoSet(viewer, { size, maxWidth, log = () => {} }) 
       const mask = await floorMask(pano);
       const area = option === 'area'; // 옵션수정 중 '선택 영역' 표시
       const label = area ? '' : `바닥재 · ${FLOORS[option]?.name ?? option}`;
-      const drawn = mask && makeMaskedLayer({ mask, color: area ? '#1aa0ff' : FLOOR_WIRE[option] ?? '#8a6a4f', label, plain: area });
+      const drawn = mask && makeMaskedLayer({ mask, color: area ? '#6c97d2' : FLOOR_WIRE[option] ?? '#8a6a4f', label, plain: area });
       if (drawn) return { texture: viewer.canvasTexture(drawn.canvas), rect: drawn.rect };
       const rect = PLACEHOLDER_RECT.floor;
       return { texture: viewer.canvasTexture(makePlaceholderLayer({ kind: 'floor', rect, label, color: FLOORS[option]?.swatch })), rect };

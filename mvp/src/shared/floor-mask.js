@@ -9,7 +9,7 @@ export const MASK_H = 1024;
 export function maskSvg(points) {
   const pts = points.map(([u, v]) => `${(u * MASK_W).toFixed(1)},${(v * MASK_H).toFixed(1)}`).join(' ');
   const data = JSON.stringify(points.map(([u, v]) => [+u.toFixed(5), +v.toFixed(5)]));
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${MASK_W}" height="${MASK_H}" viewBox="0 0 ${MASK_W} ${MASK_H}" data-weave-points='${data}'><polygon points="${pts}" fill="#1AA0FF"/></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${MASK_W}" height="${MASK_H}" viewBox="0 0 ${MASK_W} ${MASK_H}" data-weave-points='${data}'><polygon points="${pts}" fill="#6C97D2"/></svg>\n`;
 }
 
 /** 편집기로 만든 SVG면 점 목록, 아니면 null(Figma 등에서 그린 마스크) */

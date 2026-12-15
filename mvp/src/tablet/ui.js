@@ -30,12 +30,12 @@ export const NAV = [
   { target: 'nav:client', icon: 'person', label: '고객정보' },
   { target: 'nav:detail', icon: 'agent', label: '상담상세' },
   { target: 'nav:products', icon: 'bag', label: '적용제품' },
-  { target: 'nav:ohouse', icon: 'ohouse', label: '오늘의집' },
+  { target: 'nav:ohouse', icon: 'search', label: '제품검색' }, // 12/15 '오늘의집' → '제품검색'(Figma 1633:1239)
 ];
 
 export const PEN_TOOLS = [
   { tool: 'pencil', icon: 'pencil', label: '연필', color: '#003270' },
-  { tool: 'highlighter', icon: 'highlighter', label: '형광펜', color: '#1aa0ff' },
+  { tool: 'highlighter', icon: 'highlighter', label: '형광펜', color: '#6c97d2' },
   { tool: 'pen', icon: 'pen', label: '펜', color: '#205ba5' },
 ];
 export const PEN_WIDTHS = [0.5, 1, 2, 4, 8];

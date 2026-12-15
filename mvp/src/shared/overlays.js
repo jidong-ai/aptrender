@@ -81,7 +81,7 @@ export function createSphereLines(viewer, { scale = 1 } = {}) {
   }
 
   const strokes = new Map(); // id -> { line, n }
-  const template = makeLine({ color: 0x1aa0ff, width: 5, dashed: true, order: 110 });
+  const template = makeLine({ color: 0x6c97d2, width: 5, dashed: true, order: 110 });
   template.visible = false;
   const dims = [makeLine({ color: 0xffffff, width: 3, order: 112 }), makeLine({ color: 0xffffff, width: 3, order: 112 }), makeLine({ color: 0xffffff, width: 3, order: 112 })];
   dims.forEach((d) => (d.visible = false));

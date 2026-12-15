@@ -161,7 +161,7 @@ export function makeMaskedLayer({ mask, color = '#8a6a4f', label = '', plain = f
   g.fillStyle = color;
   g.fillRect(0, 0, w, h);
   if (plain) {
-    // 단색 반투명(Figma '선택 영역': #1AA0FF 20%)
+    // 단색 반투명(Figma '선택 영역': #6C97D2 20%)
     g.globalCompositeOperation = 'destination-in';
     g.fillStyle = 'rgba(0,0,0,0.3)';
     g.fillRect(0, 0, w, h);

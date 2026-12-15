@@ -13,7 +13,7 @@ const TARGET = {
   'tool:measure': '치수확인',
   'tool:annotate': '주석추가',
   'tool:options': '옵션수정',
-  'nav:ohouse': '하단 오늘의집',
+  'nav:ohouse': '하단 제품검색',
   'nav:detail': '하단 상담상세',
   'category:object': '오브제 카테고리',
   product: '제품 카드',
